@@ -1,0 +1,309 @@
+{
+  "restaurant": "WhiteSea",
+  "tagline": "A taste of the Mediterranean.",
+  "cuisine": "Mediterranean",
+  "currency": "TRY",
+  "portion_basis": "1 portion",
+  "menu": [
+    {
+      "id": 1,
+      "name": "Greek Salad",
+      "cat": "Salads",
+      "desc": "Tomato, cucumber, olives, feta and oregano.",
+      "price": 285,
+      "time": 10,
+      "icon": "🥗",
+      "recipe": {
+        "Tomato": 120,
+        "Cucumber": 80,
+        "Feta": 45,
+        "Olives": 20,
+        "OliveOil": 15
+      }
+    },
+    {
+      "id": 2,
+      "name": "Hummus & Warm Pita",
+      "cat": "Starters",
+      "desc": "Creamy chickpea hummus with lemon and tahini.",
+      "price": 195,
+      "time": 12,
+      "icon": "🫓",
+      "recipe": {
+        "Chickpeas": 100,
+        "Tahini": 20,
+        "Lemon": 15,
+        "OliveOil": 10
+      }
+    },
+    {
+      "id": 3,
+      "name": "Bruschetta",
+      "cat": "Starters",
+      "desc": "Toasted sourdough, tomato, basil and olive oil.",
+      "price": 210,
+      "time": 10,
+      "icon": "🍅",
+      "recipe": {
+        "Tomato": 100,
+        "Bread": 70,
+        "Basil": 5,
+        "OliveOil": 10
+      }
+    },
+    {
+      "id": 4,
+      "name": "Grilled Sea Bass",
+      "cat": "Main courses",
+      "desc": "Sea bass with lemon, herbs and seasonal greens.",
+      "price": 590,
+      "time": 25,
+      "icon": "🐟",
+      "recipe": {
+        "SeaBass": 220,
+        "Lemon": 20,
+        "Greens": 60,
+        "OliveOil": 15
+      }
+    },
+    {
+      "id": 5,
+      "name": "Chicken Souvlaki",
+      "cat": "Main courses",
+      "desc": "Herb-marinated chicken, tzatziki and warm pita.",
+      "price": 420,
+      "time": 22,
+      "icon": "🍢",
+      "recipe": {
+        "Chicken": 180,
+        "Yogurt": 40,
+        "Bread": 50,
+        "Cucumber": 20
+      }
+    },
+    {
+      "id": 6,
+      "name": "Lemon Herb Orzo",
+      "cat": "Pasta",
+      "desc": "Orzo pasta with lemon, parsley and parmesan.",
+      "price": 330,
+      "time": 18,
+      "icon": "🍝",
+      "recipe": {
+        "Orzo": 100,
+        "Lemon": 20,
+        "Parmesan": 25,
+        "Parsley": 5
+      }
+    },
+    {
+      "id": 7,
+      "name": "Caprese Salad",
+      "cat": "Salads",
+      "desc": "Mozzarella, ripe tomato and fresh basil.",
+      "price": 310,
+      "time": 8,
+      "icon": "🍅",
+      "recipe": {
+        "Tomato": 120,
+        "Mozzarella": 90,
+        "Basil": 8,
+        "OliveOil": 10
+      }
+    },
+    {
+      "id": 8,
+      "name": "Stuffed Vine Leaves",
+      "cat": "Starters",
+      "desc": "Rice, herbs and lemon wrapped in vine leaves.",
+      "price": 220,
+      "time": 20,
+      "icon": "🍃",
+      "recipe": {
+        "Rice": 70,
+        "VineLeaves": 80,
+        "Lemon": 10,
+        "Parsley": 5
+      }
+    },
+    {
+      "id": 9,
+      "name": "Seafood Linguine",
+      "cat": "Pasta",
+      "desc": "Linguine with prawns, garlic and cherry tomato.",
+      "price": 520,
+      "time": 24,
+      "icon": "🍤",
+      "recipe": {
+        "Linguine": 110,
+        "Prawns": 100,
+        "Tomato": 70,
+        "Garlic": 5
+      }
+    },
+    {
+      "id": 10,
+      "name": "Lamb Kofta",
+      "cat": "Main courses",
+      "desc": "Grilled kofta with herbed bulgur and yogurt.",
+      "price": 490,
+      "time": 25,
+      "icon": "🍽️",
+      "recipe": {
+        "Lamb": 180,
+        "Bulgur": 80,
+        "Yogurt": 40,
+        "Parsley": 5
+      }
+    },
+    {
+      "id": 11,
+      "name": "Roasted Vegetable Tart",
+      "cat": "Main courses",
+      "desc": "Seasonal vegetables with a crisp pastry base.",
+      "price": 350,
+      "time": 28,
+      "icon": "🥧",
+      "recipe": {
+        "Zucchini": 70,
+        "Tomato": 70,
+        "Pastry": 100,
+        "Feta": 30
+      }
+    },
+    {
+      "id": 12,
+      "name": "Pesto Gnocchi",
+      "cat": "Pasta",
+      "desc": "Potato gnocchi with basil pesto and parmesan.",
+      "price": 365,
+      "time": 16,
+      "icon": "🍝",
+      "recipe": {
+        "Gnocchi": 150,
+        "Basil": 12,
+        "Parmesan": 25,
+        "OliveOil": 10
+      }
+    },
+    {
+      "id": 13,
+      "name": "Tabbouleh",
+      "cat": "Salads",
+      "desc": "Parsley, bulgur, tomato, mint and lemon.",
+      "price": 230,
+      "time": 12,
+      "icon": "🥬",
+      "recipe": {
+        "Parsley": 35,
+        "Bulgur": 45,
+        "Tomato": 70,
+        "Lemon": 15
+      }
+    },
+    {
+      "id": 14,
+      "name": "Calamari Fritti",
+      "cat": "Starters",
+      "desc": "Crisp calamari with lemon and herb dip.",
+      "price": 370,
+      "time": 18,
+      "icon": "🦑",
+      "recipe": {
+        "Calamari": 150,
+        "Lemon": 15,
+        "Flour": 30,
+        "Yogurt": 25
+      }
+    },
+    {
+      "id": 15,
+      "name": "Chicken Piccata",
+      "cat": "Main courses",
+      "desc": "Pan-seared chicken with caper lemon sauce.",
+      "price": 445,
+      "time": 22,
+      "icon": "🍋",
+      "recipe": {
+        "Chicken": 180,
+        "Lemon": 25,
+        "Capers": 12,
+        "Butter": 15
+      }
+    },
+    {
+      "id": 16,
+      "name": "Spinach Ricotta Ravioli",
+      "cat": "Pasta",
+      "desc": "Hand-filled ravioli with sage butter.",
+      "price": 390,
+      "time": 20,
+      "icon": "🥟",
+      "recipe": {
+        "Ravioli": 150,
+        "Spinach": 45,
+        "Ricotta": 40,
+        "Butter": 15
+      }
+    },
+    {
+      "id": 17,
+      "name": "Orange Olive Oil Cake",
+      "cat": "Desserts",
+      "desc": "Moist citrus cake with fragrant olive oil.",
+      "price": 190,
+      "time": 35,
+      "icon": "🍰",
+      "recipe": {
+        "Orange": 45,
+        "Flour": 60,
+        "Eggs": 30,
+        "OliveOil": 15
+      }
+    },
+    {
+      "id": 18,
+      "name": "Panna Cotta",
+      "cat": "Desserts",
+      "desc": "Vanilla cream with a seasonal berry compote.",
+      "price": 210,
+      "time": 15,
+      "icon": "🍮",
+      "recipe": {
+        "Cream": 100,
+        "Berries": 35,
+        "Sugar": 20,
+        "Vanilla": 2
+      }
+    },
+    {
+      "id": 19,
+      "name": "Baklava",
+      "cat": "Desserts",
+      "desc": "Layered filo pastry, pistachio and light syrup.",
+      "price": 220,
+      "time": 30,
+      "icon": "🥮",
+      "recipe": {
+        "Filo": 70,
+        "Pistachio": 25,
+        "Butter": 20,
+        "Sugar": 20
+      }
+    },
+    {
+      "id": 20,
+      "name": "Lemon Sorbet",
+      "cat": "Desserts",
+      "desc": "Refreshing house-made lemon sorbet.",
+      "price": 160,
+      "time": 10,
+      "icon": "🍋",
+      "recipe": {
+        "Lemon": 60,
+        "Sugar": 30,
+        "Water": 50
+      }
+    }
+  ]
+}
